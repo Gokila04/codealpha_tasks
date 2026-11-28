@@ -1,27 +1,45 @@
-# CodeAlpha Machine Learning Internship
+# Handwritten Character Recognition
 
-## Task 1: Credit Scoring Model
+## Project Description
+This project identifies handwritten digits from 0 to 9 using Machine Learning.
 
-**Project Description:**
-This project predicts customer credit risk using Machine Learning.
+## Dataset
+- Dataset: Scikit-learn Digits Dataset
+- Total Images: 1797
+- Image Size: 8 × 8 pixels
+- Classes: 0 to 9
 
-**Dataset:** German Credit Dataset
+## Technologies Used
+- Python
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Joblib
+- Jupyter Notebook
 
-**Algorithms Used:**
+## Machine Learning Algorithm
+Multi-Layer Perceptron (MLP) Classifier
 
-* Logistic Regression
-* Decision Tree
-* Random Forest
+## Model Accuracy
+97.22%
 
-**Evaluation Metrics:**
+## Project Features
+- Loads handwritten digit images.
+- Displays sample images.
+- Trains a Machine Learning model.
+- Predicts handwritten digits.
+- Evaluates model performance.
+- Saves the trained model.
 
-* Accuracy
-* Precision
-* Recall
-* F1 Score
-* ROC-AUC
+## Project Files
+- handwritten_character_recognition.ipynb
+- handwritten_character_model.pkl
+- README.md
 
-**Tools Used:** Python, Pandas, Scikit-learn, Matplotlib
+## How to Run
+1. Open the Jupyter Notebook.
+2. Run all cells.
+3. View the model accuracy and predictions.
 
-**Conclusion:**
-The project compares different machine learning models and selects the best-performing model for credit risk prediction.
+## Result
+The model achieved 97.22% accuracy on the test dataset.
